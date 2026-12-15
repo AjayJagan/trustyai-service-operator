@@ -49,3 +49,5 @@ LABEL com.redhat.component="odh-trustyai-operator-module-container" \
       version="${CI_CONTAINER_VERSION}" \
       summary="TrustyAI Operator Module Controller" \
       description="ODH/RHOAI DSC component module controller for the TrustyAI Operator"
+
+# Exercise the TrustyAI L3 check on the POC branch.
