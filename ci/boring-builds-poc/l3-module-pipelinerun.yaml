@@ -463,13 +463,21 @@ spec:
         taskSpec:
           params:
             - name: credentials-secret
+              type: string
             - name: module-definition-path
+              type: string
             - name: module-fixture-path
+              type: string
             - name: module-config-dir
+              type: string
             - name: operator-image
+              type: string
             - name: module-namespace
+              type: string
             - name: platform-tools-image
+              type: string
             - name: platform-version
+              type: string
           volumes:
             - name: hcp-credentials
               secret:
@@ -594,10 +602,15 @@ spec:
         taskSpec:
           params:
             - name: credentials-secret
+              type: string
             - name: SNAPSHOT
+              type: string
             - name: shift-left-image
+              type: string
             - name: shift-left-fixture-path
+              type: string
             - name: module-namespace
+              type: string
           volumes:
             - name: hcp-credentials
               secret:
@@ -843,7 +856,9 @@ spec:
         taskSpec:
           params:
             - name: claim-namespace
+              type: string
             - name: owner-uid
+              type: string
           steps:
             - name: delete-owned-claims
               image: quay.io/konflux-ci/konflux-test:stable@sha256:09328e5f47da168ffe951ec9c4242cd6761e61e0a235df1bba3f5158e757446d
