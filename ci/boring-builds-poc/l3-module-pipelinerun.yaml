@@ -145,6 +145,7 @@ spec:
           results:
             - name: run-l3
             - name: operator-image
+            - name: bound-module-definition
             - name: pr-number
             - name: pr-author
             - name: pr-revision
@@ -242,7 +243,26 @@ spec:
                 OPERATOR_IMAGE=$(cat "$(results.operator-image.path)")
                 export OPERATOR_IMAGE
                 yq -e '.spec.controller.deployment.container.name == "manager" and .spec.controller.deployment.name == "trustyai-operator-module-controller-manager" and (.spec.controller.deployment.container.image | test("^[^@]+@sha256:[a-f0-9]{64}$"))' "$MODULE_DEFINITION" >/dev/null
-                yq -i '.spec.controller.deployment.container.image = strenv(OPERATOR_IMAGE)' "$MODULE_DEFINITION"
+                bound_definition=$(yq -o=json -I=0 '.spec.controller.deployment.container.image = strenv(OPERATOR_IMAGE)' "$MODULE_DEFINITION")
+                [ "${#bound_definition}" -le 3072 ] || { echo "The module definition exceeds the Tekton result size budget." >&2; exit 1; }
+                printf '%s' "$bound_definition" > "$(results.bound-module-definition.path)"
+            - name: write-snapshot-definition
+              image: quay.io/konflux-ci/konflux-test:stable@sha256:09328e5f47da168ffe951ec9c4242cd6761e61e0a235df1bba3f5158e757446d
+              env:
+                - name: MODULE_DEFINITION
+                  value: $(workspaces.source.path)/repo/$(params.module-definition-path)
+              script: |
+                #!/usr/bin/env bash
+                set -euo pipefail
+                [[ $(cat "$(results.run-l3.path)") == true ]] || exit 0
+                image=$(cat "$(results.operator-image.path)")
+                bound_definition="$(results.bound-module-definition.path)"
+                jq -e --arg image "$image" '.spec.controller.deployment.container.image == $image' "$bound_definition" >/dev/null
+                tmp=$(mktemp "${MODULE_DEFINITION}.XXXXXX")
+                trap 'rm -f -- "$tmp"' EXIT
+                cat "$bound_definition" > "$tmp"
+                chmod --reference="$MODULE_DEFINITION" "$tmp"
+                mv -f -- "$tmp" "$MODULE_DEFINITION"
             - name: lint-candidate
               image: $(params.platform-tools-image)
               env:
