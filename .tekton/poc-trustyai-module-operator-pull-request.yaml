@@ -547,3 +547,5 @@ spec:
     secret:
       secretName: '{{ git_auth_secret }}'
 status: {}
+
+# Exercise this explicitly watched path for the POC L3 check.
