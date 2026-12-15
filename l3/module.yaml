@@ -1,0 +1,36 @@
+apiVersion: config.opendatahub.io/v1alpha1
+kind: PlatformModuleDefinition
+metadata:
+  name: trustyai
+spec:
+  instance:
+    name: default-trustyai
+    type:
+      group: components.platform.opendatahub.io
+      version: v1alpha1
+      kind: TrustyAI
+  manifests:
+    format: kustomize
+    kustomize:
+      path: ../trustyai-operator-module/config/default
+  deploy:
+    namespace: system
+    platformVersion: 3.6.0
+  controller:
+    deployment:
+      name: trustyai-operator-module-controller-manager
+      container:
+        name: manager
+        image: quay.io/opendatahub/odh-trustyai-module-operator@sha256:c5763b19c8e4648e152ff4dd707d49fe8a68c6223d91ae7037f71cbc7f1a9534
+  relatedImages:
+    - RELATED_IMAGE_ODH_TRUSTYAI_SERVICE_PY_IMAGE
+    - RELATED_IMAGE_ODH_TRUSTYAI_SERVICE_OPERATOR_IMAGE
+    - RELATED_IMAGE_ODH_TA_LMES_DRIVER_IMAGE
+    - RELATED_IMAGE_ODH_TA_LMES_JOB_IMAGE
+    - RELATED_IMAGE_ODH_PYTHON_312_IMAGE
+    - RELATED_IMAGE_ODH_TRUSTYAI_GARAK_LLS_PROVIDER_DSP_IMAGE
+    - RELATED_IMAGE_ODH_TRUSTYAI_NEMO_GUARDRAILS_SERVER_IMAGE
+    - RELATED_IMAGE_ODH_EVAL_HUB_IMAGE
+    - RELATED_IMAGE_ODH_EVAL_HUB_LIGHTEVAL_IMAGE
+    - RELATED_IMAGE_ODH_EVAL_HUB_INSPECTAI_IMAGE
+    - RELATED_IMAGE_ODH_KUBE_RBAC_PROXY_IMAGE

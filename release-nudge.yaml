@@ -1,0 +1,13 @@
+{
+  "RELATED_IMAGE_ODH_EVAL_HUB_IMAGE": "quay.io/opendatahub/odh-eval-hub@sha256:12332adfd0be0b3dc88fe68816a3748db6ebb376ed2b2dd76abc044755ae8fcb",
+  "RELATED_IMAGE_ODH_EVAL_HUB_INSPECTAI_IMAGE": "quay.io/opendatahub/odh-eval-hub-inspectai@sha256:109d785568da6c43115502e32fb1ae31acb3232ae50d6551cfef7c00fdfcbe97",
+  "RELATED_IMAGE_ODH_EVAL_HUB_LIGHTEVAL_IMAGE": "quay.io/opendatahub/odh-eval-hub-lighteval@sha256:cdb64a70ad7eef2df55ac01d32fdbb88ce26a25c7475366c7d845f71abe525e6",
+  "RELATED_IMAGE_ODH_KUBE_RBAC_PROXY_IMAGE": "quay.io/opendatahub/odh-kube-rbac-proxy@sha256:a04a34815269b07874f50bfa22ad271875f0ca80e5a671af180fa0e46dddd9d9",
+  "RELATED_IMAGE_ODH_PYTHON_312_IMAGE": "registry.access.redhat.com/ubi9/python-312@sha256:dce267d27032edabc2c78689933c4687a6a0d884a470705e9c8d2ef4650059c5",
+  "RELATED_IMAGE_ODH_TA_LMES_DRIVER_IMAGE": "quay.io/opendatahub/ta-lmes-driver@sha256:8165b8580bc9153beb36a2d130bf665c62e0518fe3696cb703fa689ae8bd5670",
+  "RELATED_IMAGE_ODH_TA_LMES_JOB_IMAGE": "quay.io/opendatahub/ta-lmes-job@sha256:2f9639d80f3fb52f2be89d85156789bc7d764661a3f829612e1abcc2968faacd",
+  "RELATED_IMAGE_ODH_TRUSTYAI_GARAK_LLS_PROVIDER_DSP_IMAGE": "quay.io/opendatahub/odh-trustyai-garak-lls-provider-dsp@sha256:3405a0376fd15c920ae46feb4eeb6b6982fafc9dac335df94f42ec9723652d79",
+  "RELATED_IMAGE_ODH_TRUSTYAI_NEMO_GUARDRAILS_SERVER_IMAGE": "quay.io/opendatahub/odh-trustyai-nemo-guardrails-server@sha256:2e6b7204bc62ccedf501cacd3ec8dacdfa6f593dd5af1d94b07972389dd3943e",
+  "RELATED_IMAGE_ODH_TRUSTYAI_SERVICE_OPERATOR_IMAGE": "quay.io/opendatahub/trustyai-service-operator@sha256:73d0d76271a348679a9bb404c55cb66af41e15c1b13d7dcbb36d681e72e14322",
+  "RELATED_IMAGE_ODH_TRUSTYAI_SERVICE_PY_IMAGE": "quay.io/opendatahub/odh-trustyai-service-py@sha256:643d97ee5e97bb14bc5a1f16dff666ec9018ca8fbc6e1eca0cf7a41330c4c305"
+}

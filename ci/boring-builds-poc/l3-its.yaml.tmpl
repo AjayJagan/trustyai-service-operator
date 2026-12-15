@@ -1,0 +1,43 @@
+# Review only. Substitute the verified 40-character PipelineRun commit before applying.
+apiVersion: appstudio.redhat.com/v1beta2
+kind: IntegrationTestScenario
+metadata:
+  name: boring-builds-poc-trustyai-l3
+  namespace: open-data-hub-tenant
+  labels:
+    test.appstudio.openshift.io/optional: "true"
+spec:
+  application: boring-builds-poc
+  contexts:
+    - name: component_poc-trustyai-module-operator
+  resolverRef:
+    resolver: git
+    resourceKind: pipelinerun
+    params:
+      - name: url
+        value: https://github.com/AjayJagan/trustyai-service-operator
+      - name: revision
+        value: __PIPELINERUN_COMMIT__
+      - name: pathInRepo
+        value: ci/boring-builds-poc/l3-module-pipelinerun.yaml
+  params:
+    - name: module-component
+      value: poc-trustyai-module-operator
+    - name: module-config-dir
+      value: l3
+    - name: target-branch
+      value: boring-builds-poc
+    - name: module-definition-path
+      value: l3/module.yaml
+    - name: module-fixture-path
+      value: l3/instance.yaml
+    - name: related-images-template-path
+      value: l3/related-images.yaml
+    - name: nudge-file
+      value: release-nudge.yaml
+    - name: module-namespace
+      value: system
+    - name: platform-version
+      value: 3.6.0
+    - name: shift-left-image
+      value: ""
