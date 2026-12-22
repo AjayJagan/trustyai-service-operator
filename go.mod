@@ -16,7 +16,7 @@ require (
 	k8s.io/apimachinery v0.34.5
 	k8s.io/client-go v0.34.5
 	sigs.k8s.io/controller-runtime v0.22.5
-	sigs.k8s.io/kueue v0.16.0-devel
+	sigs.k8s.io/kueue v0.21.2
 )
 
 require (
