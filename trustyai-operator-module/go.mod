@@ -7,7 +7,7 @@ require (
 	github.com/onsi/gomega v1.43.0
 	github.com/opendatahub-io/odh-platform-utilities v0.3.1-0.20260805133659-5c0bb4bc0e75
 	github.com/opendatahub-io/odh-platform-utilities/framework v0.4.0
-	github.com/openshift/api v0.0.0-20261002115817-f8795cdde518
+	github.com/openshift/api v0.0.0-20261222181903-40a487067b99
 	k8s.io/api v0.37.1
 	k8s.io/apimachinery v0.37.1
 	k8s.io/client-go v0.37.1
