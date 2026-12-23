@@ -151,8 +151,8 @@ github.com/opendatahub-io/odh-platform-utilities v0.3.1-0.20260805133659-5c0bb4b
 github.com/opendatahub-io/odh-platform-utilities v0.3.1-0.20260805133659-5c0bb4bc0e75/go.mod h1:RbnUlLqR+D6BxqpZFjtzkKcz9UtB6BjMUOiLuBY0aeE=
 github.com/opendatahub-io/odh-platform-utilities/framework v0.4.0 h1:kiRaMPhR9JQfjkEZeqqzENViAS7gS4Q1EdSOpGKT3q8=
 github.com/opendatahub-io/odh-platform-utilities/framework v0.4.0/go.mod h1:S6DJv3u/ei458FSrKPU4Drvm8VVxjnS+SkOrEBIOjgQ=
-github.com/openshift/api v0.0.0-20261002115817-f8795cdde518 h1:m0CfIxttdj/Wu0N/uHNgj3ZCB6zQpkWhbdr6rTK1q60=
-github.com/openshift/api v0.0.0-20261002115817-f8795cdde518/go.mod h1:2oI3aXQFDjjl7l4xA9ZPSkB+l+lyfWLg7P2sWg9yEvM=
+github.com/openshift/api v0.0.0-20261222181903-40a487067b99 h1:ay2OJ+yw/JWbc7Pjnn+c654lyGGAmR8JxwBbPBlZkiI=
+github.com/openshift/api v0.0.0-20261222181903-40a487067b99/go.mod h1:2oI3aXQFDjjl7l4xA9ZPSkB+l+lyfWLg7P2sWg9yEvM=
 github.com/openshift/controller-runtime-common v0.0.0-20261026124434-bdfc411d93cd h1:ryKoDx8pbVqytd/plQ5TvOeoTTC8l4akPB6O3FZULuQ=
 github.com/openshift/controller-runtime-common v0.0.0-20261026124434-bdfc411d93cd/go.mod h1:wRo2jx/+tZd6HnYYmKayArJgL3T6LLbovLr28DGukMg=
 github.com/openshift/library-go v0.0.0-20261001144932-192662696fc7 h1:PDH/v+jap31Eb4N9q+Q3X05QHIXZA4sVyr4zb/n+Cv0=
